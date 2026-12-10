@@ -3,7 +3,7 @@
  "package": "pygameprogress",
  "version": "1.0.0",
  "title": "مكتبة pygameprogress للغة APL",
- "description": "مكتبة pygameprogress للغة APL. كلمات عربية للغة APL تلف حزمة pygameprogress.",
+ "description": "أشرطة تقدّم لألعاب pygame بأسماء عربية: الحركة والأشرطة والرسوم.",
  "entry": "pygameprogress_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
